@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10120f">
+    <meta name="description" content="TExplorer 是一个使用 C++17 编写的跨平台终端文件管理器。用熟悉的资源管理器方式，管理你的文件与工作流。">
+    <title>TExplorer — 文件资源管理器，在你的终端</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="TExplorer 首页">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span>TExplorer</span>
+      </a>
+      <nav class="main-nav" aria-label="主导航">
+        <a href="#features">功能</a>
+        <a href="#preview">界面</a>
+        <a href="#get-started">开始使用</a>
+      </nav>
+      <a class="header-link" href="https://github.com/kevin-steve772/TExplorer" target="_blank" rel="noreferrer">
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero section-wrap">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot"></span> OPEN SOURCE <span class="eyebrow-divider">/</span> C++17</p>
+          <h1>文件管理器，<br><span>在你的终端。</span></h1>
+          <p class="hero-description">熟悉的资源管理器操作，完整的终端工作流。浏览、整理、切换目录，不必离开命令行。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="https://github.com/kevin-steve772/TExplorer/releases/latest" target="_blank" rel="noreferrer">
+              获取 TExplorer <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button-quiet" href="#get-started"><span aria-hidden="true">⌘</span> 快速开始</a>
+          </div>
+          <p class="hero-meta">Linux <span>/</span> macOS <span>/</span> Windows</p>
+        </div>
+
+        <figure class="hero-screenshot-frame">
+          <img class="hero-screenshot" src="assets/screenshot1.png" alt="TExplorer 文件管理器的实际运行界面">
+        </figure>
+      </section>
+
+      <section class="quick-facts" aria-label="项目概览">
+        <div><span class="fact-value">C++17</span><span class="fact-label">原生终端体验</span></div>
+        <div><span class="fact-value">3 个平台</span><span class="fact-label">Linux · macOS · Windows</span></div>
+        <div><span class="fact-value">4 种语言</span><span class="fact-label">简中 · 繁中 · English · 梗体</span></div>
+        <div><span class="fact-value">键盘 + 鼠标</span><span class="fact-label">按你的习惯操作</span></div>
+      </section>
+
+      <section class="features section-wrap" id="features">
+        <div class="section-heading">
+          <p class="eyebrow">01 <span>/</span> BUILT FOR YOUR WORKFLOW</p>
+          <h2>不只是浏览文件。</h2>
+          <p>完整的文件管理工作流，始终留在终端里。</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="feature-index">[ 01 ]</span>
+            <h3>多标签 · 多面板</h3>
+            <p>每个标签页独立管理。左右或上下分屏，让两个目录并排工作；拖动标签即可组合面板。</p>
+            <span class="feature-hint">Ctrl+T <span>新建标签</span>　 Ctrl+W <span>关闭面板</span></span>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">[ 02 ]</span>
+            <h3>操作顺手，路径随心</h3>
+            <p>复制、剪切、粘贴、重命名、排序与回收站一应俱全。地址栏支持路径补全，搜索即时过滤。</p>
+            <span class="feature-hint">Ctrl+C <span>复制</span>　 Ctrl+V <span>粘贴</span></span>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">[ 03 ]</span>
+            <h3>任务在后台继续</h3>
+            <p>批量文件操作不会卡住界面。查看实时进度，搁置当前会话后任务依然继续运行。</p>
+            <span class="feature-hint">F7 <span>新建文件夹</span>　 F5 <span>刷新</span></span>
+          </article>
+          <article class="feature-card">
+            <span class="feature-index">[ 04 ]</span>
+            <h3>适配你的终端</h3>
+            <p>深色、浅色与经典主题，四种界面语言。支持鼠标操作，并为窄终端自适应布局。</p>
+            <span class="feature-hint">F1 <span>快捷键帮助</span>　 F9 <span>隐藏项目</span></span>
+          </article>
+        </div>
+      </section>
+
+      <section class="showcase section-wrap" id="preview">
+        <div class="showcase-heading">
+          <div class="section-heading">
+            <p class="eyebrow">02 <span>/</span> INSIDE THE TERMINAL</p>
+            <h2>一眼熟悉，<span>一直高效。</span></h2>
+          </div>
+          <p class="showcase-note">参考资源管理器的布局与操作方式，<br>在终端里也能自然上手。</p>
+        </div>
+        <div class="showcase-frame">
+          <div class="showcase-topline"><span><i></i> TExplorer / PREVIEW</span><span id="preview-count">01 — MAIN VIEW</span></div>
+          <img class="showcase-image" src="assets/screenshot1.png" alt="TExplorer 主界面：侧边导航、路径栏与文件列表" id="preview-image">
+          <div class="showcase-caption">
+            <div><span class="caption-label">界面预览</span><p id="preview-caption">熟悉的文件列表、面包屑导航与侧边栏。</p></div>
+            <div class="preview-controls" role="group" aria-label="选择界面截图">
+              <button class="preview-button is-active" type="button" data-image="assets/screenshot1.png" data-alt="TExplorer 主界面：侧边导航、路径栏与文件列表" data-caption="熟悉的文件列表、面包屑导航与侧边栏。" data-count="01 — MAIN VIEW" aria-pressed="true">01 <span>主界面</span></button>
+              <button class="preview-button" type="button" data-image="assets/screenshot2.png" data-alt="TExplorer 动作菜单：文件操作和排序选项" data-caption="右键或按 a，打开完整动作菜单。" data-count="02 — ACTION MENU" aria-pressed="false">02 <span>动作菜单</span></button>
+              <button class="preview-button" type="button" data-image="assets/screenshot3.png" data-alt="TExplorer 设置面板：语言、主题与辅助选项" data-caption="按自己的习惯选择语言、主题与显示方式。" data-count="03 — SETTINGS" aria-pressed="false">03 <span>设置面板</span></button>
+              <button class="preview-button" type="button" data-image="assets/screenshot4.png" data-alt="TExplorer 后台任务中心：文件任务进度" data-caption="文件任务在后台运行，进度随时可查看。" data-count="04 — TASK CENTER" aria-pressed="false">04 <span>任务中心</span></button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="get-started section-wrap" id="get-started">
+        <div class="install-copy">
+          <p class="eyebrow">03 <span>/</span> GET STARTED</p>
+          <h2>下一步，<br><span>打开你的终端。</span></h2>
+          <p>从源码构建，或前往 Releases 获取适用于你平台的版本。</p>
+          <a class="text-link" href="https://github.com/kevin-steve772/TExplorer" target="_blank" rel="noreferrer">查看完整安装文档 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="install-card">
+          <div class="install-card-head"><span><i></i> QUICK START</span><span>Linux / macOS</span></div>
+          <div class="code-line"><span class="code-prompt">$</span> git clone https://github.com/kevin-steve772/TExplorer.git</div>
+          <div class="code-line"><span class="code-prompt">$</span> cd TExplorer &amp;&amp; cmake -S . -B build</div>
+          <div class="code-line"><span class="code-prompt">$</span> cmake --build build</div>
+          <div class="code-line"><span class="code-prompt">$</span> ./build/TExplorer</div>
+          <div class="install-card-foot"><span>C++17 · CMake ≥ 3.16 · curses</span><a href="https://github.com/kevin-steve772/TExplorer/releases/latest" target="_blank" rel="noreferrer">下载发行版 ↗</a></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true">&gt;_</span><span>TExplorer</span></a>
+      <p>文件管理器，在你的终端。<span>开源 · 跨平台 · 为终端而生</span></p>
+      <a href="https://github.com/kevin-steve772/TExplorer" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+    </footer>
+  </body>
+</html>
